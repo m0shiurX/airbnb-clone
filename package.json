@@ -12,13 +12,13 @@
 		"@apollo/client": "^3.6.9",
 		"@changey/react-leaflet-markercluster": "^4.0.0-rc1",
 		"@headlessui/react": "^1.7.3",
-		"graphql": "^16.6.0",
+		"graphql": "^16.14.2",
 		"leaflet": "^1.8.0",
-		"next": "12.2.4",
+		"next": "15.5.18",
 		"react": "18.2.0",
 		"react-dom": "18.2.0",
 		"react-leaflet": "^4.0.2",
-		"swiper": "^8.3.2"
+		"swiper": "^12.1.2"
 	},
 	"devDependencies": {
 		"autoprefixer": "^10.4.8",
